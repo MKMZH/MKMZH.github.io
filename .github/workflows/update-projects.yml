@@ -1,0 +1,42 @@
+name: تحديث المشاريع
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/update-projects.yml"]
+permissions:
+  contents: write
+concurrency: update-projects
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the latest public releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Never listed: the profile and site repos, and projects the owner took off the site
+          skip='["MKMZH","MKMZH.github.io","snap-quality-pro","mkm-tiktok-studio"]'
+          gh api --paginate "users/MKMZH/repos?per_page=100&type=owner" \
+            | jq -s --argjson skip "$skip" '($skip|map(ascii_downcase)) as $s | add | map(select((.private or .fork or .archived)|not) | select((.name|ascii_downcase) as $n | $s|index($n)|not))' > /tmp/repos.json
+          : > /tmp/out.jsonl
+          for name in $(jq -r '.[].name' /tmp/repos.json); do
+            if gh api "repos/MKMZH/$name/releases/latest" > /tmp/rel.json 2> /tmp/err; then
+              jq -c --arg n "$name" --slurpfile r /tmp/rel.json '.[]|select(.name==$n)|{repo:.name,about:.description,url:.html_url,version:$r[0].tag_name,title:$r[0].name,date:$r[0].published_at,release:$r[0].html_url,files:[$r[0].assets[].name]}' /tmp/repos.json >> /tmp/out.jsonl
+            elif ! grep -q "404" /tmp/err; then cat /tmp/err; exit 1; fi
+          done
+          # The day stamp keeps the schedule alive: GitHub pauses schedules in repos idle for 60 days
+          jq -s --arg d "$(date -u +%F)" '{checked:$d,projects:sort_by(.repo)}' /tmp/out.jsonl > projects.json
+      - name: Save when something changed
+        run: |
+          git add projects.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "تحديث بيانات المشاريع"
+          git pull --rebase
+          git push
