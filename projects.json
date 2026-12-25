@@ -1,0 +1,45 @@
+{
+  "checked": "2026-12-25",
+  "projects": [
+    {
+      "repo": "mkm-frame",
+      "about": "MKM Frame — رفع مقاطع 4K/120 لتيك توك بجودتها الأصلية",
+      "url": "https://github.com/MKMZH/mkm-frame",
+      "version": "v1.0.0",
+      "title": "MKM Frame 1.0.0",
+      "date": "2026-12-21T06:51:25Z",
+      "release": "https://github.com/MKMZH/mkm-frame/releases/tag/v1.0.0",
+      "files": [
+        "MKM_Frame_1.0.0.apk"
+      ]
+    },
+    {
+      "repo": "school-behavior-updates",
+      "about": "ملفات تثبيت وتحديث نظام السلوك والمواظبة فقط — دون بيانات طلاب",
+      "url": "https://github.com/MKMZH/school-behavior-updates",
+      "version": "v2.22.0",
+      "title": "السلوك والمواظبة 2.22.0",
+      "date": "2026-12-25T16:03:20Z",
+      "release": "https://github.com/MKMZH/school-behavior-updates/releases/tag/v2.22.0",
+      "files": [
+        "SchoolGuidanceOffline-2.22.0-Setup.exe",
+        "SchoolGuidanceOffline-Windows.zip",
+        "update.json",
+        "update.sig"
+      ]
+    },
+    {
+      "repo": "tibyan",
+      "about": "تِبيان | TIBYAN — مدير مالي شخصي يعمل بدون إنترنت لأندرويد",
+      "url": "https://github.com/MKMZH/tibyan",
+      "version": "v0.14.3",
+      "title": "تِبيان 0.14.3",
+      "date": "2026-12-25T11:05:20Z",
+      "release": "https://github.com/MKMZH/tibyan/releases/tag/v0.14.3",
+      "files": [
+        "TIBYAN-0.14.3.apk",
+        "update.json"
+      ]
+    }
+  ]
+}
