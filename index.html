@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد | مشاريع MKM</title>
+<meta name="claude:search" content="موقع شخصي (بورتفوليو) بالعربي يعرض سبعة تطبيقات لأندرويد وويندوز وشاشة السيارة، منها مسلم FM وتِبيان وإنجازي AI. تتصفح المشاريع وتصفّيها حسب الجهاز وتفتح روابط Google Play وGitHub. تصميمه أزرق كلاين مع أبيض وأسود وبرتقالي، وكل مشروع مرسوم على الجهاز اللي يشتغل عليه.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0e);--ink:light-dark(#0b0b0d,#f5f5f5);--mute:light-dark(#55555c,#b3b3ba);--line:light-dark(#0b0b0d,#4a4a52);--grey:light-dark(#e4e4e2,#26262a);--blue:#002fa7;--org:#ff4f00;--link:light-dark(#002fa7,#9db7ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+a{color:inherit}svg{display:block}svg text{direction:rtl;font-family:Alexandria,"Segoe UI",Tahoma,sans-serif}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+:focus-visible{outline:3px solid var(--org);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--blue);color:#fff}
+nav{display:flex;align-items:center;gap:4px 24px;padding-block:14px;border-bottom:1px solid #ffffff59}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav b{font-weight:800;font-size:20px;margin-inline-end:auto}
+.top{display:grid;gap:14px 48px;padding-block:clamp(26px,4vw,48px) 0;align-items:end}
+h1{font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.3;text-wrap:balance}
+.top p{font-size:17px;max-width:46ch}
+@media(min-width:800px){.top{grid-template-columns:3fr 2fr}}
+.scene{width:100%;height:clamp(300px,42vw,620px);margin-top:clamp(12px,2vw,28px)}
+.scene a{transition:transform .25s}.scene a:hover{transform:translateY(-8px)}
+</style>
+<header class="hero">
+<div class="in">
+<nav aria-label="القائمة"><b>MKM</b><a href="#projects">المشاريع</a><a href="#common">وش يجمعها</a><a href="#contact">تواصل</a></nav>
+<div class="top">
+<h1>أنا محمد، أبني تطبيقات عربية للجوال والكمبيوتر</h1>
+<p>هنا مشاريعي السبعة، من إذاعة إسلامية على جوالك إلى تطبيق يضبط سطوع شاشة السيارة. أبنيها بالذكاء الاصطناعي مع بعض الخبرة في البرمجة. اضغط على أي جهاز عشان تشوف مشروعه.</p>
+</div>
+</div>
+
+<svg class="scene" viewBox="0 0 1400 560" preserveAspectRatio="xMidYMax slice" role="group" aria-label="طاولة عليها أجهزة، وكل جهاز يعرض مشروع">
+<defs>
+<symbol id="tib" viewBox="0 0 200 420">
+<rect width="200" height="420" rx="28" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="197" height="417" rx="27" fill="none" stroke="#6d6d78" stroke-width="1.5"/>
+<rect x="8" y="8" width="184" height="404" rx="21" fill="#fff"/><path d="M8 190V29a21 21 0 0 1 21-21h142a21 21 0 0 1 21 21v161z" fill="#17171b"/><circle cx="100" cy="20" r="4" fill="#0b0b0d"/>
+<text x="178" y="52" font-size="19" font-weight="800" fill="#fff">تِبيان</text>
+<text x="178" y="92" font-size="12" fill="#d6f5ec">تقدر تصرف اليوم</text>
+<text x="178" y="136" font-size="38" font-weight="800" fill="#fff">120 ر.س</text>
+<rect x="22" y="158" width="156" height="8" rx="4" fill="#44444d"/><rect x="78" y="158" width="100" height="8" rx="4" fill="#ff4f00"/>
+<text x="178" y="218" font-size="12" font-weight="600" fill="#0b0b0d">آخر العمليات</text>
+<g font-size="12" fill="#0b0b0d"><circle cx="166" cy="246" r="12" fill="#ffd9c7"/><text x="146" y="250">مطعم</text><text x="22" y="250" text-anchor="end">32</text>
+<circle cx="166" cy="284" r="12" fill="#cfe0ff"/><text x="146" y="288">وقود</text><text x="22" y="288" text-anchor="end">60</text>
+<circle cx="166" cy="322" r="12" fill="#d6f5ec"/><text x="146" y="326">بقالة</text><text x="22" y="326" text-anchor="end">45</text></g>
+<path d="M22 265h156M22 303h156" stroke="#e2e2e2"/><rect x="22" y="354" width="156" height="38" rx="10" fill="#0b0b0d"/><text x="100" y="378" font-size="12" font-weight="600" text-anchor="middle" fill="#fff">اسأل عن مصروفك</text>
+</symbol>
+<symbol id="inj" viewBox="0 0 200 420">
+<rect width="200" height="420" rx="28" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="197" height="417" rx="27" fill="none" stroke="#6d6d78" stroke-width="1.5"/>
+<rect x="8" y="8" width="184" height="404" rx="21" fill="#fff"/><circle cx="100" cy="20" r="4" fill="#0b0b0d"/>
+<text x="178" y="56" font-size="19" font-weight="800" fill="#0b0b0d">إنجازي AI</text>
+<text x="178" y="80" font-size="12" fill="#55555c">9 من 12 مجال فيها شواهد</text>
+<g fill="#ff4f00"><path id="fo" d="M132 104h16l5 6h25v38h-46z"/><use href="#fo" x="-55"/><use href="#fo" x="-110"/><use href="#fo" y="60"/><use href="#fo" x="-55" y="60"/><use href="#fo" x="-110" y="60"/><use href="#fo" y="120"/><use href="#fo" x="-55" y="120"/><use href="#fo" x="-110" y="120"/></g>
+<g fill="none" stroke="#9a9aa2" stroke-width="1.5" stroke-dasharray="4 3"><path d="M132 284h16l5 6h25v38h-46zM77 284h16l5 6h25v38h-46zM22 284h16l5 6h25v38h-46z"/></g>
+<g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path id="ck" d="M147 130l6 6 11-12"/><use href="#ck" x="-55"/><use href="#ck" x="-110"/><use href="#ck" y="60"/><use href="#ck" x="-55" y="60"/><use href="#ck" x="-110" y="60"/><use href="#ck" y="120"/><use href="#ck" x="-55" y="120"/><use href="#ck" x="-110" y="120"/></g>
+<rect x="22" y="352" width="156" height="40" rx="10" fill="#0b0b0d"/><text x="100" y="377" font-size="13" font-weight="600" text-anchor="middle" fill="#fff">صنّف الشواهد</text>
+</symbol>
+<symbol id="fra" viewBox="0 0 200 420">
+<rect width="200" height="420" rx="28" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="197" height="417" rx="27" fill="none" stroke="#6d6d78" stroke-width="1.5"/>
+<rect x="8" y="8" width="184" height="404" rx="21" fill="#17171b"/><circle cx="100" cy="20" r="4" fill="#000"/>
+<text x="178" y="54" font-size="17" font-weight="800" fill="#fff">MKM Frame</text>
+<svg x="22" y="70" width="156" height="262" viewBox="0 0 156 262"><rect width="156" height="262" fill="#7cc4ff"/><circle cx="112" cy="62" r="22" fill="#fff"/><path d="M0 150l46-62 38 48 26-30 46 58v98H0z" fill="#2c62c9"/><path d="M0 190q60-34 156 8v64H0z" fill="#0c3a94"/><path d="M0 226q80-26 156 6v30H0z" fill="#ff8a4d"/>
+<g fill="#3f79b5"><path d="M0 0h78v262H0z" opacity=".55"/></g><path d="M78 0v262" stroke="#fff" stroke-width="3"/><circle cx="78" cy="131" r="13" fill="#fff"/><path d="M74 126l-5 5 5 5M82 126l5 5-5 5" fill="none" stroke="#0b0b0d" stroke-width="2"/>
+<text x="146" y="22" font-size="12" font-weight="600" fill="#0b0b0d">بعد</text><text x="10" y="22" font-size="12" font-weight="600" text-anchor="end" fill="#fff">قبل</text></svg>
+<rect x="22" y="350" width="156" height="42" rx="10" fill="#fff"/><text x="100" y="376" font-size="13" font-weight="800" text-anchor="middle" fill="#0b0b0d">4K · 120fps</text>
+</symbol>
+<symbol id="net" viewBox="0 0 200 420">
+<rect width="200" height="420" rx="28" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="197" height="417" rx="27" fill="none" stroke="#6d6d78" stroke-width="1.5"/>
+<rect x="8" y="8" width="184" height="404" rx="21" fill="#fff"/><circle cx="100" cy="20" r="4" fill="#0b0b0d"/>
+<text x="178" y="54" font-size="17" font-weight="800" fill="#0b0b0d">MKM Network</text>
+<g fill="none" stroke="#002fa7" stroke-width="9" stroke-linecap="round"><path d="M34 138a92 92 0 0 1 132 0M55 160a62 62 0 0 1 90 0M76 182a33 33 0 0 1 48 0"/></g><circle cx="100" cy="206" r="9" fill="#ff4f00"/>
+<text x="100" y="250" font-size="26" font-weight="800" text-anchor="middle" fill="#0b0b0d">5G</text>
+<g font-size="13" font-weight="600" fill="#0b0b0d"><path d="M22 268h156M22 308h156M22 348h156" stroke="#d5d5d5"/><text x="178" y="293">n78</text><text x="178" y="333">n41</text><text x="178" y="373">n1</text></g>
+<rect x="22" y="278" width="40" height="22" rx="11" fill="#002fa7"/><circle cx="33" cy="289" r="8" fill="#fff"/><rect x="22" y="318" width="40" height="22" rx="11" fill="#c9c9ce"/><circle cx="51" cy="329" r="8" fill="#fff"/><rect x="22" y="358" width="40" height="22" rx="11" fill="#c9c9ce"/><circle cx="51" cy="369" r="8" fill="#fff"/>
+</symbol>
+<symbol id="mus" viewBox="0 0 200 420">
+<rect width="200" height="420" rx="28" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="197" height="417" rx="27" fill="none" stroke="#6d6d78" stroke-width="1.5"/>
+<rect x="8" y="8" width="184" height="404" rx="21" fill="#06503d"/><circle cx="100" cy="20" r="4" fill="#0b0b0d"/>
+<text x="178" y="54" font-size="19" font-weight="800" fill="#fff">مسلم FM</text><rect x="22" y="38" width="46" height="20" rx="10" fill="#e6bd55"/><text x="45" y="52" font-size="11" font-weight="800" text-anchor="middle" fill="#06322a">مباشر</text>
+<g transform="translate(100 146)"><rect x="-52" y="-52" width="104" height="104" fill="#e6bd55"/><rect x="-52" y="-52" width="104" height="104" fill="#e6bd55" transform="rotate(45)"/><g fill="none" stroke="#06503d" stroke-width="2"><rect x="-43" y="-43" width="86" height="86"/><rect x="-43" y="-43" width="86" height="86" transform="rotate(45)"/></g><circle r="31" fill="#06503d"/><path d="M-9-15v30l25-15z" fill="#fff"/></g>
+<text x="100" y="250" font-size="14" font-weight="800" text-anchor="middle" fill="#fff">إذاعة القرآن الكريم</text>
+<g stroke="#e6bd55" stroke-width="4" stroke-linecap="round"><path d="M30 281v6M41 274v20M52 268v32M63 277v14M74 271v26M85 264v40M96 274v20M107 269v30M118 278v12M129 266v36M140 273v22M151 270v28M162 278v12M173 281v6"/></g>
+<g font-size="12" font-weight="600" fill="#fff"><rect x="22" y="320" width="156" height="32" rx="8" fill="#0b6a52"/><text x="166" y="340">التلاوات</text><rect x="22" y="360" width="156" height="32" rx="8" fill="#0b6a52"/><text x="166" y="380">مؤقت النوم</text></g><path d="M38 330l-6 6 6 6M38 370l-6 6 6 6" fill="none" stroke="#e6bd55" stroke-width="2.5"/>
+</symbol>
+<symbol id="sch" viewBox="0 0 480 380">
+<path d="M205 300h70l10 66h-90z" fill="#8f8f97"/><path d="M205 300h70l3 18h-76z" fill="#5d5d66"/><rect x="150" y="364" width="180" height="12" rx="4" fill="#b9b9c0"/>
+<rect width="480" height="304" rx="14" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="477" height="301" rx="13" fill="none" stroke="#6d6d78" stroke-width="1.5"/><rect x="10" y="10" width="460" height="280" rx="6" fill="#fff"/>
+<path d="M350 10h114a6 6 0 0 1 6 6v268a6 6 0 0 1-6 6H350z" fill="#002fa7"/><g font-size="13" fill="#fff"><text x="454" y="46" font-size="15" font-weight="800">السلوك</text><rect x="358" y="64" width="104" height="30" rx="4" fill="#fff"/><text x="452" y="84" font-weight="600" fill="#002fa7">الغياب</text><text x="452" y="122">المخالفات</text><text x="452" y="158">النماذج</text><text x="452" y="194">الطلاب</text></g>
+<text x="334" y="46" font-size="16" font-weight="800" fill="#0b0b0d">غياب اليوم</text><rect x="26" y="28" width="104" height="28" rx="4" fill="#ff4f00"/><text x="78" y="47" font-size="12" font-weight="800" text-anchor="middle" fill="#0b0b0d">اطبع النموذج</text>
+<path d="M26 72h308M26 114h308M26 156h308M26 198h308M26 240h308" stroke="#cfcfd4"/>
+<g font-size="13" fill="#0b0b0d"><text x="334" y="98">طالب 1</text><text x="334" y="140">طالب 2</text><text x="334" y="182">طالب 3</text><text x="334" y="224">طالب 4</text><text x="334" y="266">طالب 5</text></g>
+<g font-size="12" font-weight="600" text-anchor="middle"><g fill="#dfe7ff"><rect x="26" y="81" width="64" height="24" rx="12"/><rect x="26" y="165" width="64" height="24" rx="12"/><rect x="26" y="207" width="64" height="24" rx="12"/></g><g fill="#ffd9c7"><rect x="26" y="123" width="64" height="24" rx="12"/><rect x="26" y="249" width="64" height="24" rx="12"/></g><g fill="#0b0b0d"><text x="58" y="98">حاضر</text><text x="58" y="140">غائب</text><text x="58" y="182">حاضر</text><text x="58" y="224">حاضر</text><text x="58" y="266">غائب</text></g></g>
+</symbol>
+<symbol id="car" viewBox="0 0 420 260">
+<path d="M180 226h60l22 34H158z" fill="#5d5d66"/><rect width="420" height="232" rx="22" fill="#0b0b0d"/><rect x="1.5" y="1.5" width="417" height="229" rx="21" fill="none" stroke="#6d6d78" stroke-width="1.5"/><rect x="12" y="12" width="396" height="208" rx="12" fill="#101b3d"/>
+<path d="M12 170q90-44 200-18t196-24v80a12 12 0 0 1-12 12H24a12 12 0 0 1-12-12z" fill="#1c3176"/><path d="M182 220l22-66h12l22 66z" fill="#0b0b0d"/><path d="M209 160v10M209 180v12M209 202v14" stroke="#fff" stroke-width="3"/>
+<g stroke="#ffe08a" stroke-width="6" stroke-linecap="round"><circle cx="350" cy="76" r="17" fill="#ffe08a" stroke="none"/><path d="M350 44v-6M350 114v-6M318 76h-6M388 76h-6M327 53l-4-4M373 99l4 4M327 99l-4 4M373 53l4-4"/></g>
+<text x="292" y="66" font-size="17" fill="#fff">سطوع الشاشة</text><text x="292" y="102" font-size="30" font-weight="800" fill="#fff">70%</text>
+<rect x="34" y="124" width="258" height="14" rx="7" fill="#3a4c8c"/><rect x="112" y="124" width="180" height="14" rx="7" fill="#fff"/><circle cx="112" cy="131" r="15" fill="#ff4f00"/>
+</symbol>
+<linearGradient id="wall" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#0a45d6" stop-opacity="0"/><stop offset=".75" stop-color="#0a45d6"/></linearGradient>
+</defs>
+<path d="M1400 0L820 0 480 505H1400z" fill="url(#wall)" opacity=".75"/><path d="M700 0H610L270 505h100z" fill="url(#wall)" opacity=".6"/>
+<rect y="505" width="1400" height="55" fill="#ff4f00"/><rect y="505" width="1400" height="7" fill="#ff8a4d"/>
+<path d="M20 522h300l-40 12H-40zM230 524h140l-50 16H180zM360 524h170l-60 18H300zM560 520h300l-60 14H500zM850 524h190l-70 20H770zM1050 524h178l-60 20H980zM1207 524h136l-60 16H1137z" fill="#a83300"/>
+<a href="#school" aria-label="نظام السلوك والمواظبة"><use href="#sch" x="445" y="108" width="510" height="404"/></a>
+<a href="#car-app" aria-label="سطوع السيارة"><use href="#car" x="14" y="342" width="275" height="170"/></a>
+<a href="#frame" aria-label="MKM Frame"><use href="#fra" x="232" y="246" width="132" height="277"/></a>
+<a href="#injazi" aria-label="إنجازي AI"><use href="#inj" x="376" y="196" width="156" height="328"/></a>
+<a href="#muslim" aria-label="مسلم FM"><use href="#mus" x="860" y="150" width="178" height="374"/></a>
+<a href="#tibyan" aria-label="تِبيان"><use href="#tib" x="1050" y="205" width="152" height="319"/></a>
+<a href="#network" aria-label="MKM Network"><use href="#net" x="1213" y="255" width="128" height="269"/></a>
+</svg>
+</header>
+
+<style>
+#projects{padding-block:clamp(36px,5vw,72px)}
+h2{font-weight:800;font-size:clamp(28px,3.6vw,42px);line-height:1.35}
+.head{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
+.fil{display:flex;flex-wrap:wrap;gap:8px}
+.fil button{font:600 15px Alexandria,Tahoma,sans-serif;min-height:44px;padding:0 16px;background:none;color:var(--ink);border:1px solid var(--line);cursor:pointer}
+.fil button:hover{background:var(--grey)}
+.fil [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.note{color:var(--mute);font-size:14px;margin-block:10px 22px}
+.list{display:grid;gap:clamp(28px,4vw,52px) 24px}
+.list li.p{border-top:3px solid var(--line)}
+.list li[hidden]{display:none}
+.pic{display:block;height:300px;overflow:hidden;padding-top:32px;color:#fff}
+.pic svg{margin:auto;width:210px;height:441px}
+.pic .w{width:min(88%,390px);height:auto;aspect-ratio:480/380}.pic .c{width:min(86%,370px);height:auto;aspect-ratio:420/260;margin-top:22px}
+.b{background:var(--blue)}.k{background:light-dark(#0b0b0d,#2c2c33)}.o{background:var(--org)}.g{background:var(--grey)}
+h3{font-weight:800;font-size:26px;line-height:1.4}
+.tx{padding-top:16px}.on{color:var(--mute);font-size:14px}
+.tx p{margin-top:8px;max-width:62ch}
+.tx ul{margin-top:12px}.tx ul li{border-top:1px solid var(--grey);padding-block:7px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;margin-top:16px;background:var(--org);color:#0b0b0d;font-weight:600;text-decoration:none}
+.btn:hover{background:#ff7433}
+.dev{display:inline-block;margin-top:16px;font-weight:600;font-size:15px;color:var(--mute)}
+@media(min-width:660px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}.big{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px)}.big .pic{height:auto;min-height:480px;padding-top:44px;position:relative}.big .pic svg{position:absolute;inset-inline:0;width:270px;height:567px}.big h3{font-size:clamp(30px,4vw,44px)}.big .tx{padding-block:24px}.big:nth-child(2) .pic{order:2}}
+</style>
+<main>
+<section id="projects"><div class="in">
+<div class="head"><h2>المشاريع</h2>
+<div class="fil" role="group" aria-label="صفّ حسب الجهاز"><button id="f-all" data-f="" aria-pressed="true">الكل</button><button id="f-m" data-f="m" aria-pressed="false">أندرويد</button><button id="f-w" data-f="w" aria-pressed="false">ويندوز</button><button id="f-c" data-f="c" aria-pressed="false">السيارة</button></div></div>
+<p class="note">الشاشات رسومات توضيحية ببيانات تجريبية، مو لقطات من التطبيقات.</p>
+<ul class="list">
+
+<li class="p big" id="muslim" data-d="m"><div class="pic o"><svg aria-hidden="true"><use href="#mus"/></svg></div><div class="tx">
+<h3>مسلم FM</h3><span class="on">أندرويد · إذاعات إسلامية وتلاوات</span>
+<p>إذاعات القرآن والسنة وتلاوات القراء في تطبيق واحد. مشروع خيري أهديته لوالديّ وعائلتي.</p>
+<ul><li>بث مباشر لإذاعة القرآن من الرياض ونداء الإسلام والسنة النبوية</li><li>مكتبة تلاوات لعدد من القراء، وقسم للسيرة والقصص</li><li>مصمم حالات واتساب بأشكال إسلامية</li><li>مؤقت نوم ووضع داكن، وبدون إعلانات</li></ul>
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.zahrani.muslimfm&amp;hl=ar">حمّل مسلم FM من Google Play</a></div></li>
+
+<li class="p big" id="tibyan" data-d="m"><div class="pic b"><svg aria-hidden="true"><use href="#tib"/></svg></div><div class="tx">
+<h3>تِبيان</h3><span class="on">أندرويد · إدارة المصروف</span>
+<p>يقرأ رسائل البنك في جوالك ويسجل العمليات بنفسه، ثم يقول لك كم تقدر تصرف اليوم إلى نزول الراتب.</p>
+<ul><li>يفهم رسائل البنوك السعودية بالعربي والإنجليزي</li><li>ميزانية من راتب إلى راتب، مع الالتزامات والأهداف</li><li>يكشف الاشتراكات ويجيب عن أسئلتك من بياناتك</li><li>بياناتك مشفّرة على جهازك، بدون خوادم وبدون إعلانات</li></ul>
+<a class="btn" href="https://github.com/MKMZH/tibyan">افتح تِبيان في GitHub</a></div></li>
+
+<li class="p big" id="injazi" data-d="m"><div class="pic k"><svg aria-hidden="true"><use href="#inj"/></svg></div><div class="tx">
+<h3>إنجازي AI</h3><span class="on">أندرويد · ملف إنجاز المعلم</span>
+<p>يرتّب ملف الإنجاز المهني للمعلم: يحلل الشواهد بالذكاء الاصطناعي ويحط كل شاهد في مجاله.</p>
+<ul><li>يصنّف الشواهد على 12 مجال أداء</li><li>يقرأ مجلداتك من Google Drive ويحفظ فيها</li><li>يوضح لك المجالات الناقصة</li><li>مساعد ذكي وتقارير جاهزة</li></ul>
+<span class="dev">قيد التطوير</span></div></li>
+
+<li class="p" id="frame" data-d="m"><div class="pic o"><svg aria-hidden="true"><use href="#fra"/></svg></div><div class="tx">
+<h3>MKM Frame</h3><span class="on">أندرويد · فيديوهات تيك توك</span>
+<p>يجهّز الفيديو على جوالك ويرفعه إلى تيك توك بدقة 4K و120 إطار. تقدر تقارن قبل وبعد، وتضيف صوت من جوالك. مجاني وبدون علامة مائية.</p>
+<a class="btn" href="https://github.com/MKMZH/mkm-frame">افتح MKM Frame في GitHub</a></div></li>
+
+<li class="p" id="network" data-d="m"><div class="pic g"><svg aria-hidden="true"><use href="#net"/></svg></div><div class="tx">
+<h3>MKM Network</h3><span class="on">أندرويد · مودم Zyxel FWA505</span>
+<p>يتحكم في مودم الـ5G من جوالك: يعرض قوة الإشارة لحظة بلحظة، ويثبّت التردد أو البرج، ويجرّب الترددات عشان يلقى الأنسب لك.</p>
+<span class="dev">قيد التطوير</span></div></li>
+
+<li class="p" id="school" data-d="w"><div class="pic b"><svg class="w" aria-hidden="true"><use href="#sch"/></svg></div><div class="tx">
+<h3>نظام السلوك والمواظبة</h3><span class="on">ويندوز · للوكيل والموجه الطلابي</span>
+<p>يسجل مخالفات الطلاب وغيابهم ويطبع النماذج لأولياء الأمور. يشتغل بدون إنترنت، وبيانات الطلاب تبقى على جهاز المدرسة.</p>
+<a class="btn" href="https://github.com/MKMZH/school-behavior-updates/releases">حمّل البرنامج من GitHub</a></div></li>
+
+<li class="p" id="car-app" data-d="c"><div class="pic k"><svg class="c" aria-hidden="true"><use href="#car"/></svg></div><div class="tx">
+<h3>سطوع السيارة</h3><span class="on">شاشة أندرويد في السيارة</span>
+<p>يتحكم في سطوع شاشة السيارة المستقلة بدون إنترنت. سويته لسيارتي.</p>
+<span class="dev">للاستخدام الشخصي</span></div></li>
+</ul></div></section>
+
+<style>
+#common{background:var(--blue);color:#fff;padding-block:clamp(36px,5vw,72px)}
+.tri{display:grid;gap:28px 40px;margin-top:26px}.tri div{border-top:1px solid #fff;padding-top:14px}
+.tri p{margin-top:6px;max-width:44ch}
+@media(min-width:660px){.tri{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:#0b0b0d;color:#fff;padding-block:clamp(32px,4vw,56px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:center;justify-content:space-between}
+.mail{display:inline-flex;align-items:center;min-height:44px;font-size:17px;text-underline-offset:6px}.act{display:flex;flex-wrap:wrap;gap:10px}.act .btn{margin:0;border:0;font:600 16px Alexandria,Tahoma,sans-serif;cursor:pointer}.act .alt{background:#fff}.act .alt:hover{background:#dcdcdc}
+footer p{font-weight:800;font-size:clamp(22px,3vw,32px);line-height:1.5}
+</style>
+<section id="common"><div class="in"><h2>وش يجمع هالمشاريع</h2>
+<div class="tri">
+<div><h3>مبنية بالذكاء الاصطناعي</h3><p>أبني تطبيقاتي عن طريق الذكاء الاصطناعي، مع بعض الخبرة عندي في البرمجة.</p></div>
+<div><h3>العربي أول</h3><p>الواجهات مبنية من اليمين لليسار من البداية، مو مترجمة بعدين.</p></div>
+<div><h3>بياناتك عندك</h3><p>تِبيان، <bdi>MKM Frame</bdi> ونظام السلوك تعالج الملفات والبيانات على جهازك، بدون خوادم خاصة فيها.</p></div>
+<div><h3>تبدأ من حاجة فعلية</h3><p>مصروف الشهر، مودم البيت، شاشة السيارة. كل مشروع يحل شي محدد.</p></div>
+</div></div></section>
+</main>
+<footer id="contact"><div class="in"><div><p>تواصل معي</p><a class="mail" href="mailto:mohammed.k.z@outlook.com" dir="ltr">mohammed.k.z@outlook.com</a></div>
+<div class="act"><button class="btn" id="copy" type="button" aria-live="polite">انسخ الإيميل</button><a class="btn alt" href="https://github.com/MKMZH">حسابي في GitHub</a></div></div></footer>
+<script>
+{
+const btns=document.querySelectorAll('.fil button');
+btns.forEach(b=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.list>li').forEach(l=>l.hidden=!!b.dataset.f&&l.dataset.d!==b.dataset.f);
+}));
+const copy=document.getElementById('copy');
+copy.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('mohammed.k.z@outlook.com');copy.textContent='انتسخ'}
+  catch{copy.textContent='ما انتسخ، انسخه يدوي'}
+  setTimeout(()=>copy.textContent='انسخ الإيميل',2000);
+});
+// a device in the scene can point at a project the filter has hidden
+document.querySelectorAll('.scene a').forEach(a=>a.addEventListener('click',()=>btns[0].click()));
+}
+</script>
+</body>
+</html>
