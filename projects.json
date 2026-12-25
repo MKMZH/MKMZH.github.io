@@ -2,6 +2,18 @@
   "checked": "2026-12-25",
   "projects": [
     {
+      "repo": "dabit-alsutoo",
+      "about": "ضابط السطوع — التحكم بسطوع شاشة السيارة (أندرويد)، جدولة ليل/نهار، بلا إنترنت",
+      "url": "https://github.com/MKMZH/dabit-alsutoo",
+      "version": "1.2.0",
+      "title": null,
+      "date": "2026-12-25T20:47:56Z",
+      "release": "https://github.com/MKMZH/dabit-alsutoo/raw/main/release/MKM-Brightness-1.2.0.apk",
+      "files": [
+        "MKM-Brightness-1.2.0.apk"
+      ]
+    },
+    {
       "repo": "mkm-frame",
       "about": "MKM Frame — رفع مقاطع 4K/120 لتيك توك بجودتها الأصلية",
       "url": "https://github.com/MKMZH/mkm-frame",
