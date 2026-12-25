@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#002fa7">
 <title>محمد | مشاريع MKM</title>
-<meta name="claude:search" content="موقع شخصي (بورتفوليو) بالعربي يعرض سبعة تطبيقات لأندرويد وويندوز وشاشة السيارة، منها مسلم FM وتِبيان وإنجازي AI. تتصفح المشاريع وتصفّيها حسب الجهاز وتفتح روابط Google Play وGitHub. تصميمه أزرق كلاين مع أبيض وأسود وبرتقالي، وكل مشروع مرسوم على الجهاز اللي يشتغل عليه.">
+<meta name="claude:search" content="موقع شخصي (بورتفوليو) بالعربي يعرض تطبيقات لأندرويد وويندوز وشاشة السيارة، منها مسلم FM وتِبيان وإنجازي AI. تتصفح المشاريع وتصفّيها حسب الجهاز وتفتح روابط Google Play وGitHub. تصميمه أزرق كلاين مع أبيض وأسود وبرتقالي، وكل مشروع مرسوم على الجهاز اللي يشتغل عليه.">
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#fff;--ink:#0b0b0d;--mute:#55555c;--line:#0b0b0d;--grey:#e4e4e2;--k:#0b0b0d;--blue:#002fa7;--org:#ff4f00}
@@ -47,7 +47,7 @@ h1{font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.3;text-wrap:bala
 <nav aria-label="القائمة"><b>MKM</b><a href="#projects">المشاريع</a><a href="#common">وش يجمعها</a><a href="#contact">تواصل</a></nav>
 <div class="top">
 <h1>أنا محمد، أبني تطبيقات عربية للجوال والكمبيوتر</h1>
-<p>هنا مشاريعي السبعة، من إذاعة إسلامية على جوالك إلى تطبيق يضبط سطوع شاشة السيارة. أبنيها بالذكاء الاصطناعي مع بعض الخبرة في البرمجة. اضغط على أي جهاز عشان تشوف مشروعه.</p>
+<p>هنا مشاريعي، من إذاعة إسلامية على جوالك إلى تطبيق يضبط سطوع شاشة السيارة. أبنيها بالذكاء الاصطناعي مع بعض الخبرة في البرمجة. اضغط على أي جهاز عشان تشوف مشروعه.</p>
 </div>
 </div>
 
@@ -172,6 +172,8 @@ h3{font-weight:800;font-size:26px;line-height:1.4}
 .tx ul{margin-top:12px}.tx ul li{border-top:1px solid var(--grey);padding-block:7px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;margin-top:16px;background:var(--org);color:#0b0b0d;font-weight:600;text-decoration:none}
 .btn:hover{background:#ff7433}
+.tx .ver{margin-top:14px;font-size:15px;font-weight:600}
+.name{display:grid;place-items:center;padding:24px;text-align:center;font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.3;overflow-wrap:anywhere}
 .dev{display:inline-block;margin-top:16px;font-weight:600;font-size:15px;color:var(--mute)}
 @media(min-width:660px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}.big{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px)}.big .pic{height:auto;min-height:480px;padding-top:44px;position:relative}.big .pic svg{position:absolute;inset-inline:0;width:270px;height:567px}.big h3{font-size:clamp(30px,4vw,44px)}.big .tx{padding-block:24px}.big:nth-child(2) .pic{order:2}}
 </style>
@@ -188,11 +190,11 @@ h3{font-weight:800;font-size:26px;line-height:1.4}
 <ul><li>بث مباشر لإذاعة القرآن من الرياض ونداء الإسلام والسنة النبوية</li><li>مكتبة تلاوات لعدد من القراء، وقسم للسيرة والقصص</li><li>مصمم حالات واتساب بأشكال إسلامية</li><li>مؤقت نوم ووضع داكن، وبدون إعلانات</li></ul>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.zahrani.muslimfm&amp;hl=ar">حمّل مسلم FM من Google Play</a></div></li>
 
-<li class="p big" id="tibyan" data-d="m"><div class="pic b"><svg aria-hidden="true"><use href="#tib"/></svg></div><div class="tx">
+<li class="p big" id="tibyan" data-repo="tibyan" data-d="m"><div class="pic b"><svg aria-hidden="true"><use href="#tib"/></svg></div><div class="tx">
 <h3>تِبيان</h3><span class="on">أندرويد · إدارة المصروف</span>
 <p>يقرأ رسائل البنك في جوالك ويسجل العمليات بنفسه، ثم يقول لك كم تقدر تصرف اليوم إلى نزول الراتب.</p>
 <ul><li>يفهم رسائل البنوك السعودية بالعربي والإنجليزي</li><li>ميزانية من راتب إلى راتب، مع الالتزامات والأهداف</li><li>يكشف الاشتراكات ويجيب عن أسئلتك من بياناتك</li><li>بياناتك مشفّرة على جهازك، بدون خوادم وبدون إعلانات</li></ul>
-<a class="btn" href="https://github.com/MKMZH/tibyan">افتح تِبيان في GitHub</a></div></li>
+<a class="btn" href="https://github.com/MKMZH/tibyan/releases/latest">حمّل تِبيان من GitHub</a></div></li>
 
 <li class="p big" id="injazi" data-d="m"><div class="pic k"><svg aria-hidden="true"><use href="#inj"/></svg></div><div class="tx">
 <h3>إنجازي AI</h3><span class="on">أندرويد · ملف إنجاز المعلم</span>
@@ -200,20 +202,20 @@ h3{font-weight:800;font-size:26px;line-height:1.4}
 <ul><li>يصنّف الشواهد على 12 مجال أداء</li><li>يقرأ مجلداتك من Google Drive ويحفظ فيها</li><li>يوضح لك المجالات الناقصة</li><li>مساعد ذكي وتقارير جاهزة</li></ul>
 <span class="dev">قيد التطوير</span></div></li>
 
-<li class="p" id="frame" data-d="m"><div class="pic o"><svg aria-hidden="true"><use href="#fra"/></svg></div><div class="tx">
+<li class="p" id="frame" data-repo="mkm-frame" data-d="m"><div class="pic o"><svg aria-hidden="true"><use href="#fra"/></svg></div><div class="tx">
 <h3>MKM Frame</h3><span class="on">أندرويد · فيديوهات تيك توك</span>
 <p>يجهّز الفيديو على جوالك ويرفعه إلى تيك توك بدقة 4K و120 إطار. تقدر تقارن قبل وبعد، وتضيف صوت من جوالك. مجاني وبدون علامة مائية.</p>
-<a class="btn" href="https://github.com/MKMZH/mkm-frame">افتح MKM Frame في GitHub</a></div></li>
+<a class="btn" href="https://github.com/MKMZH/mkm-frame/releases/latest">حمّل MKM Frame من GitHub</a></div></li>
 
 <li class="p" id="network" data-d="m"><div class="pic g"><svg aria-hidden="true"><use href="#net"/></svg></div><div class="tx">
 <h3>MKM Network</h3><span class="on">أندرويد · مودم Zyxel FWA505</span>
 <p>يتحكم في مودم الـ5G من جوالك: يعرض قوة الإشارة لحظة بلحظة، ويثبّت التردد أو البرج، ويجرّب الترددات عشان يلقى الأنسب لك.</p>
 <span class="dev">قيد التطوير</span></div></li>
 
-<li class="p" id="school" data-d="w"><div class="pic b"><svg class="w" aria-hidden="true"><use href="#sch"/></svg></div><div class="tx">
+<li class="p" id="school" data-repo="school-behavior-updates" data-d="w"><div class="pic b"><svg class="w" aria-hidden="true"><use href="#sch"/></svg></div><div class="tx">
 <h3>نظام السلوك والمواظبة</h3><span class="on">ويندوز · للوكيل والموجه الطلابي</span>
 <p>يسجل مخالفات الطلاب وغيابهم ويطبع النماذج لأولياء الأمور. يشتغل بدون إنترنت، وبيانات الطلاب تبقى على جهاز المدرسة.</p>
-<a class="btn" href="https://github.com/MKMZH/school-behavior-updates/releases">حمّل البرنامج من GitHub</a></div></li>
+<a class="btn" href="https://github.com/MKMZH/school-behavior-updates/releases/latest">حمّل البرنامج من GitHub</a></div></li>
 
 <li class="p" id="car-app" data-d="c"><div class="pic k"><svg class="c" aria-hidden="true"><use href="#car"/></svg></div><div class="tx">
 <h3>سطوع السيارة</h3><span class="on">شاشة أندرويد في السيارة</span>
@@ -255,6 +257,30 @@ copy.addEventListener('click',async()=>{
   catch{copy.textContent='ما انتسخ، انسخه يدوي'}
   setTimeout(()=>copy.textContent='انسخ الإيميل',2000);
 });
+// projects.json is refreshed every hour by the repo's workflow; without it the page stays as written
+const day=new Intl.DateTimeFormat('ar-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Riyadh'});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const mine=u=>String(u).startsWith('https://github.com/MKMZH/')?u:'https://github.com/MKMZH';
+function card(p){
+  const files=p.files||[],w=files.some(f=>/\.(exe|msi)$/i.test(f)),m=files.some(f=>/\.apk$/i.test(f));
+  // repo descriptions read "name — what it does"; release titles read "name 1.2.0"
+  const [a,...b]=String(p.about||'').split(' — '),num=p.version.replace(/^v/i,'');
+  const name=(b.length?a:String(p.title||'').replace(num,'').replace(/\bv$/i,'')).trim()||p.repo,about=b.length?b.join(' — '):a;
+  const li=el('li','p'),pic=el('div','pic b name',name),tx=el('div','tx');
+  li.id='p-'+p.repo.toLowerCase();li.dataset.repo=p.repo;li.dataset.d=m?'m':w?'w':'';
+  tx.append(el('h3','',name),el('span','on',m?'أندرويد':w?'ويندوز':'مشروع جديد'));
+  if(about)tx.append(el('p','',about));
+  const go=el('a','btn','حمّله من GitHub');go.href=mine(p.release);tx.append(go);li.append(pic,tx);
+  return li;
+}
+fetch('https://raw.githubusercontent.com/MKMZH/MKMZH.github.io/main/projects.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  for(const p of d.projects){
+    let li=[...document.querySelectorAll('.list>li')].find(l=>l.dataset.repo===p.repo);
+    if(!li){li=card(p);document.querySelector('.list').append(li)}
+    li.querySelector('.btn').before(el('p','ver','الإصدار '+p.version.replace(/^v/i,'')+'، '+day.format(new Date(p.date))));
+  }
+  document.querySelector('.fil [aria-pressed=true]').click();
+}).catch(()=>{});
 // a device in the scene can point at a project the filter has hidden
 document.querySelectorAll('.scene a').forEach(a=>a.addEventListener('click',()=>btns[0].click()));
 }
