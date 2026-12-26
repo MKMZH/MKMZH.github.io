@@ -299,7 +299,7 @@ function card(p){
   const go=el('a','btn','حمّل التطبيق');go.href=mine(p.download||p.release);tx.append(go);li.append(pic,tx);
   return li;
 }
-fetch('https://raw.githubusercontent.com/MKMZH/MKMZH.github.io/main/projects.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+fetch('https://raw.githubusercontent.com/MKMZH/MKMZH.github.io/main/projects.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
   for(const p of d.projects){
     let li=[...document.querySelectorAll('.list>li')].find(l=>(l.dataset.repo||'').toLowerCase().split(' ').includes(p.repo.toLowerCase())||l.querySelector('h3').textContent===info(p).name);
     if(!li){li=card(p);document.querySelector('.list').append(li)}
