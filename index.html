@@ -299,7 +299,9 @@ function card(p){
   const go=el('a','btn','حمّل التطبيق');go.href=mine(p.download||p.release);tx.append(go);li.append(pic,tx);
   return li;
 }
-fetch('https://raw.githubusercontent.com/MKMZH/MKMZH.github.io/main/projects.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+const load=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject());
+// the site's own copy is the freshest; GitHub's raw copy can lag a few minutes
+load('projects.json').catch(()=>load('https://raw.githubusercontent.com/MKMZH/MKMZH.github.io/main/projects.json')).then(d=>{
   for(const p of d.projects){
     let li=[...document.querySelectorAll('.list>li')].find(l=>(l.dataset.repo||'').toLowerCase().split(' ').includes(p.repo.toLowerCase())||l.querySelector('h3').textContent===info(p).name);
     if(!li){li=card(p);document.querySelector('.list').append(li)}
