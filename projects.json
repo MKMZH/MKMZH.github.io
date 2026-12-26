@@ -35,7 +35,8 @@
       "release": "https://github.com/MKMZH/mkm-frame/releases/tag/v1.0.1",
       "files": [
         "TokPure_1.0.1.apk"
-      ]
+      ],
+      "download": "https://github.com/MKMZH/mkm-frame/releases/download/v1.0.1/TokPure_1.0.1.apk"
     },
     {
       "repo": "school-behavior-updates",
@@ -50,7 +51,8 @@
         "SchoolGuidanceOffline-Windows.zip",
         "update.json",
         "update.sig"
-      ]
+      ],
+      "download": "https://github.com/MKMZH/school-behavior-updates/releases/download/v2.22.0/SchoolGuidanceOffline-2.22.0-Setup.exe"
     },
     {
       "repo": "tibyan",
@@ -63,7 +65,8 @@
       "files": [
         "TIBYAN-0.14.3.apk",
         "update.json"
-      ]
+      ],
+      "download": "https://github.com/MKMZH/tibyan/releases/download/v0.14.3/TIBYAN-0.14.3.apk"
     }
   ]
 }
