@@ -26,7 +26,7 @@ jobs:
           : > /tmp/out.jsonl
           for name in $(jq -r '.[].name' /tmp/repos.json); do
             if gh api "repos/MKMZH/$name/releases/latest" > /tmp/rel.json 2> /tmp/err; then
-              jq -c --arg n "$name" --slurpfile r /tmp/rel.json '.[]|select(.name==$n)|{repo:.name,about:.description,url:.html_url,version:$r[0].tag_name,title:$r[0].name,date:$r[0].published_at,release:$r[0].html_url,files:[$r[0].assets[].name]}' /tmp/repos.json >> /tmp/out.jsonl
+              jq -c --arg n "$name" --slurpfile r /tmp/rel.json '.[]|select(.name==$n)|{repo:.name,about:.description,url:.html_url,version:$r[0].tag_name,title:$r[0].name,date:$r[0].published_at,release:$r[0].html_url,files:[$r[0].assets[].name],download:([$r[0].assets[]|select(.name|test("\\.(apk|exe|msi)$";"i"))|.browser_download_url]|first)}' /tmp/repos.json >> /tmp/out.jsonl
             elif ! grep -q "404" /tmp/err; then cat /tmp/err; exit 1
             # No GitHub Release: use the newest installer kept in the repo's release/ folder
             elif gh api "repos/MKMZH/$name/contents/release" > /tmp/dir.json 2> /tmp/err; then
