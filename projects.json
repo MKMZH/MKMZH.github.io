@@ -58,15 +58,15 @@
       "repo": "tibyan",
       "about": "تِبيان | TIBYAN — مدير مالي شخصي يعمل بدون إنترنت لأندرويد",
       "url": "https://github.com/MKMZH/tibyan",
-      "version": "v0.15.0",
-      "title": "تِبيان v0.15.0",
-      "date": "2026-12-26T22:36:47Z",
-      "release": "https://github.com/MKMZH/tibyan/releases/tag/v0.15.0",
+      "version": "v0.16.1",
+      "title": "تِبيان 0.16.1",
+      "date": "2026-12-27T06:13:31Z",
+      "release": "https://github.com/MKMZH/tibyan/releases/tag/v0.16.1",
       "files": [
-        "TIBYAN-0.15.0.apk",
+        "TIBYAN-0.16.1.apk",
         "update.json"
       ],
-      "download": "https://github.com/MKMZH/tibyan/releases/download/v0.15.0/TIBYAN-0.15.0.apk"
+      "download": "https://github.com/MKMZH/tibyan/releases/download/v0.16.1/TIBYAN-0.16.1.apk"
     }
   ]
 }
